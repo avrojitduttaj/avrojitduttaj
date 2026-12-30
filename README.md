@@ -2,7 +2,7 @@
 
 # Hey, I'm Avrojit Dutta 👋
 
-**Full-Stack & Local-First AI Engineer** · **B.Tech IT '29 @ DJSCE** · **GSSoC '26 Contributor**
+**Full-Stack (MERN · Next.js) & Local-First AI Engineer** · **B.Tech IT '29 @ DJSCE** · **GSSoC '26 Contributor**
 
 *Building durable backend workflows, privacy-first AI tools, and clean open-source web software.*
 
@@ -87,10 +87,12 @@
     </td>
   </tr>
   <tr>
-    <td><b>Backend &amp; Workflows</b></td>
+    <td><b>Backend &amp; Databases</b></td>
     <td>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Temporal-141414?style=for-the-badge&logo=temporal&logoColor=white" alt="Temporal" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     </td>

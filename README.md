@@ -1,30 +1,3 @@
-<div align="center">
-
-# Hey, I'm Avrojit Dutta 👋
-
-**Full-Stack (MERN · Next.js) & Local-First AI Engineer** · **B.Tech IT '29 @ DJSCE** · **GSSoC '26 Contributor**
-
-*Building durable backend workflows, privacy-first AI tools, and clean open-source web software.*
-
-<p>
-  <a href="https://www.linkedin.com/in/avrojitduttaj">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:avrojitduttaj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://dev.to/avrojitduttaj">
-    <img src="https://img.shields.io/badge/Dev.to_Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
-  </a>
-  <a href="https://github.com/avrojitduttaj?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repos" />
-  </a>
-</p>
-
-</div>
-
----
-
 ### `$ whoami`
 
 <div align="center">

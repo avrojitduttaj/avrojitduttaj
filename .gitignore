@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw / intermediate photo assets (keep only the final SVGs)
+profile.jpg
+profile.png
+source-photo.*
+source-prepped.png
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
